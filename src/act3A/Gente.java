@@ -60,9 +60,17 @@ public class Gente {
 	public void setNumeroDocumentoIdentidad(int numeroDocumentoIdentidad) {
 		this.numeroDocumentoIdentidad = numeroDocumentoIdentidad;
 	}
+
 	
+	public String toString() {
+		return "Gente [nombre=" + nombre + ", apellidos=" + apellidos + ", edad=" + edad + ", casado=" + casado
+				+ ", numeroDocumentoIdentidad=" + numeroDocumentoIdentidad + "]";
+	}
 	
-	
+	public void mostrar() {
+		System.out.println(toString());
+	}
+
 	
 	
 	
